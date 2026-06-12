@@ -1,0 +1,311 @@
+/* ============================================================
+   NewHair Title — font-face declarations
+   ============================================================ */
+
+@font-face {
+  font-family: 'NewHair Title';
+  src: url('Title-Thin.eot');
+  src: url('Title-Thin.eot?#iefix') format('embedded-opentype'),
+       url('Title-Thin.woff2') format('woff2'),
+       url('Title-Thin.woff') format('woff'),
+       url('Title-Thin.ttf') format('truetype');
+  font-weight: 100;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'NewHair Title';
+  src: url('Title-ThinItalic.eot');
+  src: url('Title-ThinItalic.eot?#iefix') format('embedded-opentype'),
+       url('Title-ThinItalic.woff2') format('woff2'),
+       url('Title-ThinItalic.woff') format('woff'),
+       url('Title-ThinItalic.ttf') format('truetype');
+  font-weight: 100;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'NewHair Title';
+  src: url('Title-ExtraLight.eot');
+  src: url('Title-ExtraLight.eot?#iefix') format('embedded-opentype'),
+       url('Title-ExtraLight.woff2') format('woff2'),
+       url('Title-ExtraLight.woff') format('woff'),
+       url('Title-ExtraLight.ttf') format('truetype');
+  font-weight: 200;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'NewHair Title';
+  src: url('Title-ExtraLightItalic.eot');
+  src: url('Title-ExtraLightItalic.eot?#iefix') format('embedded-opentype'),
+       url('Title-ExtraLightItalic.woff2') format('woff2'),
+       url('Title-ExtraLightItalic.woff') format('woff'),
+       url('Title-ExtraLightItalic.ttf') format('truetype');
+  font-weight: 200;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'NewHair Title';
+  src: url('Title-Light.eot');
+  src: url('Title-Light.eot?#iefix') format('embedded-opentype'),
+       url('Title-Light.woff2') format('woff2'),
+       url('Title-Light.woff') format('woff'),
+       url('Title-Light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'NewHair Title';
+  src: url('Title-LightItalic.eot');
+  src: url('Title-LightItalic.eot?#iefix') format('embedded-opentype'),
+       url('Title-LightItalic.woff2') format('woff2'),
+       url('Title-LightItalic.woff') format('woff'),
+       url('Title-LightItalic.ttf') format('truetype');
+  font-weight: 300;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'NewHair Title';
+  src: url('Title-Regular.eot');
+  src: url('Title-Regular.eot?#iefix') format('embedded-opentype'),
+       url('Title-Regular.woff2') format('woff2'),
+       url('Title-Regular.woff') format('woff'),
+       url('Title-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'NewHair Title';
+  src: url('Title-Italic.eot');
+  src: url('Title-Italic.eot?#iefix') format('embedded-opentype'),
+       url('Title-Italic.woff2') format('woff2'),
+       url('Title-Italic.woff') format('woff'),
+       url('Title-Italic.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'NewHair Title';
+  src: url('Title-SemiBold.eot');
+  src: url('Title-SemiBold.eot?#iefix') format('embedded-opentype'),
+       url('Title-SemiBold.woff2') format('woff2'),
+       url('Title-SemiBold.woff') format('woff'),
+       url('Title-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'NewHair Title';
+  src: url('Title-SemiBoldItalic.eot');
+  src: url('Title-SemiBoldItalic.eot?#iefix') format('embedded-opentype'),
+       url('Title-SemiBoldItalic.woff2') format('woff2'),
+       url('Title-SemiBoldItalic.woff') format('woff'),
+       url('Title-SemiBoldItalic.ttf') format('truetype');
+  font-weight: 600;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'NewHair Title';
+  src: url('Title-Bold.eot');
+  src: url('Title-Bold.eot?#iefix') format('embedded-opentype'),
+       url('Title-Bold.woff2') format('woff2'),
+       url('Title-Bold.woff') format('woff'),
+       url('Title-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'NewHair Title';
+  src: url('Title-BoldItalic.eot');
+  src: url('Title-BoldItalic.eot?#iefix') format('embedded-opentype'),
+       url('Title-BoldItalic.woff2') format('woff2'),
+       url('Title-BoldItalic.woff') format('woff'),
+       url('Title-BoldItalic.ttf') format('truetype');
+  font-weight: 700;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'NewHair Title';
+  src: url('Title-ExtraBold.eot');
+  src: url('Title-ExtraBold.eot?#iefix') format('embedded-opentype'),
+       url('Title-ExtraBold.woff2') format('woff2'),
+       url('Title-ExtraBold.woff') format('woff'),
+       url('Title-ExtraBold.ttf') format('truetype');
+  font-weight: 800;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'NewHair Title';
+  src: url('Title-ExtraBoldItalic.eot');
+  src: url('Title-ExtraBoldItalic.eot?#iefix') format('embedded-opentype'),
+       url('Title-ExtraBoldItalic.woff2') format('woff2'),
+       url('Title-ExtraBoldItalic.woff') format('woff'),
+       url('Title-ExtraBoldItalic.ttf') format('truetype');
+  font-weight: 800;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'NewHair Title';
+  src: url('Title-Heavy.eot');
+  src: url('Title-Heavy.eot?#iefix') format('embedded-opentype'),
+       url('Title-Heavy.woff2') format('woff2'),
+       url('Title-Heavy.woff') format('woff'),
+       url('Title-Heavy.ttf') format('truetype');
+  font-weight: 900;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'NewHair Title';
+  src: url('Title-HeavyItalic.eot');
+  src: url('Title-HeavyItalic.eot?#iefix') format('embedded-opentype'),
+       url('Title-HeavyItalic.woff2') format('woff2'),
+       url('Title-HeavyItalic.woff') format('woff'),
+       url('Title-HeavyItalic.ttf') format('truetype');
+  font-weight: 900;
+  font-style: italic;
+}
+
+/* ============================================================
+   NewHair Text — font-face declarations
+   ============================================================ */
+
+@font-face {
+  font-family: 'NewHair Text';
+  src: url('Text-Thin.woff2') format('woff2'),
+       url('Text-Thin.otf') format('opentype');
+  font-weight: 100;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'NewHair Text';
+  src: url('Text-ThinSlanted.woff2') format('woff2'),
+       url('Text-ThinSlanted.otf') format('opentype');
+  font-weight: 100;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'NewHair Text';
+  src: url('Text-Light.woff2') format('woff2'),
+       url('Text-Light.otf') format('opentype');
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'NewHair Text';
+  src: url('Text-LightSlanted.woff2') format('woff2'),
+       url('Text-LightSlanted.otf') format('opentype');
+  font-weight: 300;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'NewHair Text';
+  src: url('Text-Regular.woff2') format('woff2'),
+       url('Text-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'NewHair Text';
+  src: url('Text-RegularSlanted.woff2') format('woff2'),
+       url('Text-RegularSlanted.otf') format('opentype');
+  font-weight: 400;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'NewHair Text';
+  src: url('Text-Medium.woff2') format('woff2'),
+       url('Text-Medium.otf') format('opentype');
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'NewHair Text';
+  src: url('Text-MediumSlanted.woff2') format('woff2'),
+       url('Text-MediumSlanted.otf') format('opentype');
+  font-weight: 500;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'NewHair Text';
+  src: url('Text-Bold.woff2') format('woff2'),
+       url('Text-Bold.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'NewHair Text';
+  src: url('Text-BoldSlanted.woff2') format('woff2'),
+       url('Text-BoldSlanted.otf') format('opentype');
+  font-weight: 700;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'NewHair Text';
+  src: url('Text-ExtraBold.woff2') format('woff2'),
+       url('Text-ExtraBold.otf') format('opentype');
+  font-weight: 800;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'NewHair Text';
+  src: url('Text-ExtraBoldSlanted.woff2') format('woff2'),
+       url('Text-ExtraBoldSlanted.otf') format('opentype');
+  font-weight: 800;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'NewHair Text';
+  src: url('Text-Black.woff2') format('woff2'),
+       url('Text-Black.otf') format('opentype');
+  font-weight: 900;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'NewHair Text';
+  src: url('Text-BlackSlanted.woff2') format('woff2'),
+       url('Text-BlackSlanted.otf') format('opentype');
+  font-weight: 900;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'NewHair Text';
+  src: url('Text-Super.woff2') format('woff2'),
+       url('Text-Super.otf') format('opentype');
+  font-weight: 950;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'NewHair Text';
+  src: url('Text-SuperSlanted.woff2') format('woff2'),
+       url('Text-SuperSlanted.otf') format('opentype');
+  font-weight: 950;
+  font-style: italic;
+}
